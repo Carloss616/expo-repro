@@ -2,7 +2,14 @@ import { Href, Link, Stack } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 /** One entry per reproduction; each lives in `app/issues/<slug>/`. */
-const ISSUES: { href: Href; title: string; packageName: string; platforms: string }[] = [];
+const ISSUES: { href: Href; title: string; packageName: string; platforms: string }[] = [
+  {
+    href: '/issues/router-anchor-params',
+    title: "A cold deep link copies its params onto the stack's anchor screen",
+    packageName: 'expo-router',
+    platforms: 'Web',
+  },
+];
 
 export default function Index() {
   return (
