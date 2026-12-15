@@ -9,6 +9,12 @@ const ISSUES: { href: Href; title: string; packageName: string; platforms: strin
     packageName: 'expo-router',
     platforms: 'Web',
   },
+  {
+    href: '/issues/okhttp5-await-crash',
+    title: 'Call.await() crashes with OkHttp 5 when its coroutine is cancelled',
+    packageName: 'expo-modules-core',
+    platforms: 'Android',
+  },
 ];
 
 export default function Index() {
